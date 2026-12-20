@@ -1,0 +1,366 @@
+
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #0b0b0b;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+/* CONTEÚDO DA HOME */
+
+.home {
+  padding: 30px 50px;
+}
+
+/* BANNER PRINCIPAL */
+
+.hero-banner {
+  min-height: 380px;
+  padding: 60px;
+
+  display: flex;
+  align-items: center;
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(10, 10, 10, 0.98),
+      rgba(10, 10, 10, 0.75),
+      rgba(10, 10, 10, 0.3)
+    ),
+    linear-gradient(135deg, #292016, #111111, #3a2020);
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  border-radius: 14px;
+  margin-bottom: 50px;
+  overflow: hidden;
+}
+
+.hero-content {
+  max-width: 600px;
+}
+
+.hero-label {
+  display: inline-block;
+  color: #e9b949;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+.hero-content h1 {
+  color: #ffffff;
+  font-size: 42px;
+  margin-bottom: 18px;
+}
+
+.hero-content p {
+  color: #bbbbbb;
+  font-size: 16px;
+  line-height: 1.7;
+  margin-bottom: 28px;
+}
+
+/* NOTA DO TOP 1 */
+
+.hero-rating {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+
+  color: #e9b949;
+  font-weight: bold;
+  margin-bottom: 25px;
+}
+
+.hero-rating span {
+  color: #aaaaaa;
+  font-size: 13px;
+  font-weight: normal;
+}
+
+/* BOTÃO DO BANNER */
+
+.hero-button {
+  display: inline-block;
+  padding: 13px 24px;
+
+  background-color: #e9b949;
+  color: #111111;
+
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 7px;
+
+  transition: 0.3s;
+}
+
+.hero-button:hover {
+  background-color: #ffffff;
+  transform: translateY(-2px);
+}
+
+/* SEÇÕES DA HOME */
+
+.anime-section {
+  margin-bottom: 50px;
+}
+
+.anime-section h2 {
+  font-size: 24px;
+  margin-bottom: 25px;
+  padding-left: 12px;
+  border-left: 4px solid #e9b949;
+}
+
+/* GRADE DE ANIMES */
+
+.anime-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 25px;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 600px) {
+  .home {
+    padding: 20px;
+  }
+
+  .hero-banner {
+    min-height: 320px;
+    padding: 30px 22px;
+  }
+
+  .hero-content h1 {
+    font-size: 30px;
+  }
+
+  .hero-content p {
+    font-size: 14px;
+  }
+
+  .anime-section h2 {
+    font-size: 21px;
+  }
+
+  .anime-grid {
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+    gap: 15px;
+  }
+}
+
+
+/* SELO TOP 1 */
+
+.hero-banner {
+  position: relative;
+}
+
+.top1-seal {
+  position: absolute;
+  top: 30px;
+  right: 35px;
+
+  width: 105px;
+  height: 105px;
+
+  border: 3px solid #e9b949;
+  border-radius: 50%;
+
+  background: rgba(20, 17, 10, 0.9);
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  color: #e9b949;
+
+  box-shadow:
+    0 0 12px rgba(233, 185, 73, 0.4),
+    inset 0 0 12px rgba(233, 185, 73, 0.15);
+}
+
+.top1-seal span {
+  font-size: 38px;
+  font-weight: bold;
+  line-height: 1;
+}
+
+.top1-seal small {
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  margin-top: 5px;
+}
+
+/* SELO NO CELULAR */
+
+@media (max-width: 600px) {
+  .top1-seal {
+    width: 75px;
+    height: 75px;
+    top: 15px;
+    right: 15px;
+  }
+
+  .top1-seal span {
+    font-size: 27px;
+  }
+
+  .top1-seal small {
+    font-size: 9px;
+  }
+}
+
+/* CABEÇALHO DAS SEÇÕES */
+
+.section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 25px;
+  gap: 15px;
+}
+
+.section-header h2 {
+  margin-bottom: 0;
+}
+
+/* BOTÃO VER TODOS */
+
+.see-all {
+  color: #e9b949;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: bold;
+  white-space: nowrap;
+  transition: 0.3s;
+}
+
+.see-all:hover {
+  color: #ffffff;
+  transform: translateX(4px);
+}
+
+/* CARROSSEL DE DESTAQUES */
+
+.anime-carousel {
+  display: flex;
+  gap: 25px;
+
+  overflow-x: auto;
+  scroll-behavior: smooth;
+
+  padding: 5px 5px 15px;
+}
+.carousel-item {
+  flex: 0 0 220px;
+  min-width: 0;
+}
+
+@media (max-width: 600px) {
+  .carousel-item {
+    flex-basis: 165px;
+  }
+
+  .anime-carousel {
+    gap: 15px;
+  }
+}
+
+/* BARRA DE ROLAGEM */
+
+.anime-carousel::-webkit-scrollbar {
+  height: 6px;
+}
+
+.anime-carousel::-webkit-scrollbar-thumb {
+  background: #e9b949;
+  border-radius: 10px;
+}
+
+.anime-carousel::-webkit-scrollbar-track {
+  background: #1c1c1c;
+  border-radius: 10px;
+}
+
+/* CONTAINER DO CARROSSEL */
+
+.carousel-container {
+  position: relative;
+}
+
+/* SETAS DO CARROSSEL */
+
+.carousel-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 2;
+
+  width: 42px;
+  height: 42px;
+
+  border: none;
+  border-radius: 50%;
+
+  background: #e9b949;
+  color: #111111;
+
+  font-size: 16px;
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.carousel-arrow:hover {
+  background: #ffffff;
+  transform: translateY(-50%) scale(1.1);
+}
+
+.carousel-left {
+  left: -18px;
+}
+
+.carousel-right {
+  right: -18px;
+}
+
+@media (max-width: 600px) {
+  .carousel-arrow {
+    width: 32px;
+    height: 32px;
+    font-size: 12px;
+  }
+
+  .carousel-left {
+    left: -10px;
+  }
+
+  .carousel-right {
+    right: -10px;
+  }
+}
+
+.carousel-arrow:active {
+  transform: translateY(-50%) scale(0.95);
+}
+
+.carousel-arrow:focus-visible {
+  outline: 2px solid #ffffff;
+  outline-offset: 3px;
+}

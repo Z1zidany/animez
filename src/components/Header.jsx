@@ -54,6 +54,10 @@ const [menuUsuarioAberto, setMenuUsuarioAberto] = useState(false);
     Favoritos
   </NavLink>
 
+  <NavLink to="/desafios" onClick={fecharMenu}>
+  Desafios
+</NavLink>
+
   <NavLink to="/calendario" onClick={fecharMenu}>
     <FontAwesomeIcon icon={faCalendarDays} />
     Calendário

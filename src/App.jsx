@@ -13,6 +13,7 @@ import "./styles/AnimeCard.css";
 import Calendario from "./pages/Calendario";
 import AnimeDetalhes from "./pages/AnimeDetalhes";
 import Perfil from "./pages/Perfil";
+import Desafios from "./pages/Desafios";
 
 function App() {
   return (
@@ -27,6 +28,7 @@ function App() {
         <Route path="/calendario" element={<Calendario />} />
         <Route path="/animes/:slug" element={<AnimeDetalhes />} />
         <Route path="/perfil" element={<Perfil />} />
+        <Route path="/desafios" element={<Desafios />} />
       </Routes>
     </BrowserRouter>
   );

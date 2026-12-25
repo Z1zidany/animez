@@ -1,0 +1,392 @@
+
+.desafios-page {
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 40px 5%;
+}
+
+/* CABEÇALHO */
+
+.desafios-heading {
+  margin-bottom: 35px;
+}
+
+.desafios-heading > span,
+.desafios-section-title > div > span {
+  color: #e9b949;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.desafios-heading h1 {
+  color: #fff;
+  font-size: 34px;
+  margin: 10px 0;
+}
+
+.desafios-heading p {
+  color: #999;
+  font-size: 14px;
+}
+
+/* TEMPORADA */
+
+.desafios-season {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 28px;
+  background: linear-gradient(110deg, #292111, #171717 70%);
+  border: 1px solid #55421d;
+  border-radius: 12px;
+  margin-bottom: 40px;
+}
+
+.desafios-season span,
+.season-countdown span {
+  color: #e9b949;
+  font-size: 10px;
+  font-weight: bold;
+  letter-spacing: 1.5px;
+}
+
+.desafios-season h2 {
+  color: #fff;
+  font-size: 22px;
+  margin: 10px 0;
+}
+
+.desafios-season p {
+  color: #aaa;
+  font-size: 13px;
+}
+
+.season-countdown {
+  text-align: right;
+}
+
+.season-countdown strong {
+  display: block;
+  color: #fff;
+  font-size: 20px;
+  margin-top: 10px;
+}
+
+/* SEÇÕES */
+
+.desafios-section {
+  margin-bottom: 40px;
+}
+
+.desafios-section-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.desafios-section-title h2 {
+  color: #fff;
+  font-size: 22px;
+  margin-top: 7px;
+}
+
+.challenge-status {
+  color: #8dcc9c;
+  background: #19291e;
+  border: 1px solid #315b3b;
+  padding: 7px 12px;
+  border-radius: 20px;
+  font-size: 11px;
+}
+
+/* DESAFIO ATUAL */
+
+.challenge-current {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  padding: 28px;
+  background: #151515;
+  border: 1px solid #333;
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+.challenge-current:hover {
+  border-color: #e9b949;
+}
+
+.challenge-icon {
+  width: 85px;
+  height: 85px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #292111;
+  border-radius: 12px;
+  font-size: 38px;
+}
+
+.challenge-info {
+  flex: 1;
+}
+
+.challenge-info h3,
+.upcoming-card h3 {
+  color: #fff;
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+.challenge-info p,
+.upcoming-card p {
+  color: #999;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.challenge-progress {
+  max-width: 430px;
+  margin-top: 20px;
+}
+
+.challenge-progress-text {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 9px;
+  font-size: 11px;
+}
+
+.challenge-progress-text span {
+  color: #888;
+}
+
+.challenge-progress-text strong {
+  color: #e9b949;
+}
+
+.challenge-progress-bar {
+  width: 100%;
+  height: 7px;
+  background: #303030;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.challenge-progress-bar div {
+  height: 100%;
+  background: #e9b949;
+  border-radius: 10px;
+}
+
+.challenge-reward {
+  min-width: 105px;
+  text-align: center;
+  border-left: 1px solid #333;
+  padding-left: 25px;
+}
+
+.challenge-reward span,
+.special-reward span {
+  display: block;
+  color: #888;
+  font-size: 9px;
+  letter-spacing: 1px;
+}
+
+.challenge-reward strong {
+  display: block;
+  color: #e9b949;
+  font-size: 25px;
+  margin-top: 8px;
+}
+
+.challenge-reward small {
+  color: #999;
+  font-size: 11px;
+}
+
+/* PRÓXIMOS DESAFIOS */
+
+.upcoming-challenges {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.upcoming-card {
+  padding: 22px;
+  background: #151515;
+  border: 1px solid #292929;
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+.upcoming-card:hover {
+  border-color: #e9b949;
+  transform: translateY(-4px);
+}
+
+.upcoming-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 22px;
+}
+
+.upcoming-card-top span {
+  color: #e9b949;
+  font-size: 10px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.upcoming-card-top div {
+  font-size: 25px;
+}
+
+.upcoming-card h3 {
+  font-size: 16px;
+}
+
+.upcoming-card p {
+  min-height: 60px;
+}
+
+.upcoming-reward {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid #292929;
+  padding-top: 15px;
+  margin-top: 15px;
+}
+
+.upcoming-reward span {
+  color: #888;
+  font-size: 11px;
+}
+
+.upcoming-reward strong {
+  color: #e9b949;
+  font-size: 13px;
+}
+
+/* CONQUISTA ESPECIAL */
+
+.special-challenge {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  padding: 25px;
+  background: linear-gradient(110deg, #211a2b, #171717);
+  border: 1px solid #49345f;
+  border-radius: 12px;
+  margin-top: 15px;
+}
+
+.special-icon {
+  font-size: 45px;
+}
+
+.special-info {
+  flex: 1;
+}
+
+.special-info > span {
+  color: #c59be8;
+  font-size: 10px;
+  font-weight: bold;
+  letter-spacing: 1.5px;
+}
+
+.special-info h2 {
+  color: #fff;
+  font-size: 19px;
+  margin: 8px 0;
+}
+
+.special-info p {
+  color: #999;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.special-reward {
+  text-align: right;
+}
+
+.special-reward strong {
+  display: block;
+  color: #c59be8;
+  margin-top: 9px;
+  font-size: 14px;
+}
+
+/* OBSERVAÇÃO */
+
+.challenges-note {
+  color: #666;
+  font-size: 11px;
+  text-align: center;
+  margin-top: 30px;
+  line-height: 1.6;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 800px) {
+  .upcoming-challenges {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .challenge-current {
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 550px) {
+  .desafios-page {
+    padding: 25px 5%;
+  }
+
+  .desafios-season {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .season-countdown {
+    text-align: left;
+  }
+
+  .upcoming-challenges {
+    grid-template-columns: 1fr;
+  }
+
+  .challenge-current {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .challenge-reward {
+    width: 100%;
+    text-align: left;
+    border-left: none;
+    border-top: 1px solid #333;
+    padding: 15px 0 0;
+  }
+
+  .special-challenge {
+    flex-wrap: wrap;
+  }
+
+  .special-reward {
+    width: 100%;
+    text-align: left;
+  }
+}

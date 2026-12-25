@@ -1,5 +1,6 @@
 
 import { useState } from "react";
+import { Link, NavLink } from "react-router-dom";
 
 import "../styles/Header.css";
 
@@ -10,35 +11,55 @@ import {
   faUser,
   faCalendarDays,
   faBars,
-  faXmark
+  faXmark,
+  faHeart,
+  faGear,
+  faRightToBracket
 } from "@fortawesome/free-solid-svg-icons";
 
 function Header() {
-
-  const [menuAberto, setMenuAberto] = useState(false);
+const [menuAberto, setMenuAberto] = useState(false);
+const [menuUsuarioAberto, setMenuUsuarioAberto] = useState(false);
 
   function alternarMenu() {
     setMenuAberto(!menuAberto);
   }
 
+  function fecharMenu() {
+    setMenuAberto(false);
+  }
+
   return (
     <header className="header">
 
-      <div className="header-logo">
+      <Link to="/" className="header-logo" onClick={fecharMenu}>
         ANIMEZ<span>.</span>
-      </div>
+      </Link>
 
-      <nav className={`header-nav ${menuAberto ? "active" : ""}`}>
-        <a href="/" onClick={() => setMenuAberto(false)}>Início</a>
-        <a href="/animes" onClick={() => setMenuAberto(false)}>Animes</a>
-        <a href="/top-20" onClick={() => setMenuAberto(false)}>Top 20</a>
-        <a href="/favoritos" onClick={() => setMenuAberto(false)}>Favoritos</a>
+      
+<nav className={`header-nav ${menuAberto ? "active" : ""}`}>
+  <NavLink to="/" end onClick={fecharMenu}>
+    Início
+  </NavLink>
 
-        <a href="/calendario" onClick={() => setMenuAberto(false)}>
-          <FontAwesomeIcon icon={faCalendarDays} />
-          Calendário
-        </a>
-      </nav>
+  <NavLink to="/animes" onClick={fecharMenu}>
+    Animes
+  </NavLink>
+
+  <NavLink to="/top-20" onClick={fecharMenu}>
+    Top 20
+  </NavLink>
+
+  <NavLink to="/favoritos" onClick={fecharMenu}>
+    Favoritos
+  </NavLink>
+
+  <NavLink to="/calendario" onClick={fecharMenu}>
+    <FontAwesomeIcon icon={faCalendarDays} />
+    Calendário
+  </NavLink>
+</nav>
+
 
       <div className="header-search">
         <FontAwesomeIcon icon={faMagnifyingGlass} />
@@ -51,9 +72,58 @@ function Header() {
 
       <div className="header-actions">
 
-        <button aria-label="Perfil">
-          <FontAwesomeIcon icon={faUser} />
-        </button>
+        
+<div className="user-menu-wrapper">
+
+  <button
+    className="user-menu-button"
+    onClick={() => setMenuUsuarioAberto(!menuUsuarioAberto)}
+    aria-label="Abrir menu do usuário"
+    aria-expanded={menuUsuarioAberto}
+  >
+    <FontAwesomeIcon icon={faUser} />
+  </button>
+
+  {menuUsuarioAberto && (
+    <div className="user-dropdown">
+
+      <div className="user-dropdown-header">
+        <strong>Minha conta</strong>
+        <span>Bem-vindo ao Animez!</span>
+      </div>
+
+            <Link
+  to="/perfil"
+  onClick={() => setMenuUsuarioAberto(false)}
+>
+  <FontAwesomeIcon icon={faUser} />
+  Meu perfil
+</Link>
+
+      <Link
+        to="/favoritos"
+        onClick={() => setMenuUsuarioAberto(false)}
+      >
+        <FontAwesomeIcon icon={faHeart} />
+        Meus favoritos
+      </Link>
+
+      <div className="user-dropdown-option">
+        <FontAwesomeIcon icon={faGear} />
+        Configurações
+        <span>Em breve</span>
+      </div>
+
+      <div className="user-dropdown-footer">
+        <FontAwesomeIcon icon={faRightToBracket} />
+        Entrar / Cadastrar
+      </div>
+
+    </div>
+  )}
+
+</div>
+
 
         <button
           className="menu-mobile"

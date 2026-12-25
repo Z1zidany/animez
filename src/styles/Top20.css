@@ -1,0 +1,259 @@
+
+/* CABEÇALHO */
+
+.top20-header {
+  text-align: center;
+  padding: 35px 0 20px;
+}
+
+.top20-header span {
+  color: #e9b949;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.top20-header h1 {
+  font-size: 38px;
+  margin: 20px 0 12px;
+}
+
+.top20-header p {
+  color: #aaa;
+  font-size: 15px;
+}
+
+
+/* PÓDIO */
+
+.top20-podium {
+  margin: 35px 0 60px;
+  text-align: center;
+}
+
+.top20-podium h2,
+.top20-list h2 {
+  font-size: 23px;
+  margin-bottom: 35px;
+}
+
+.podium-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 20px;
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.podium-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  width: 220px;
+  padding: 25px 15px;
+  background: #171717;
+  border: 1px solid #333;
+  border-radius: 12px 12px 0 0;
+  transition: transform .3s ease;
+}
+
+.podium-card:hover {
+  transform: translateY(-6px);
+}
+
+.podium-card span {
+  font-size: 13px;
+  font-weight: bold;
+  color: #aaa;
+  margin-bottom: 12px;
+}
+
+.podium-card h3 {
+  font-size: 19px;
+  color: white;
+}
+
+.podium-card.first {
+  height: 230px;
+  border-color: #e9b949;
+  background: linear-gradient(
+    to bottom,
+    #3a3017,
+    #171717
+  );
+}
+
+.podium-card.first span {
+  color: #e9b949;
+  font-size: 16px;
+}
+
+.podium-card.second {
+  height: 190px;
+}
+
+.podium-card.third {
+  height: 165px;
+}
+
+
+/* RANKING COMPLETO */
+
+.top20-list {
+  margin-bottom: 50px;
+}
+
+.top20-list h2 {
+  border-bottom: 1px solid #292929;
+  padding-bottom: 18px;
+}
+
+.top20-list-container {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 700px) {
+  .top20-header h1 {
+    font-size: 30px;
+  }
+
+  .podium-container {
+    gap: 10px;
+  }
+
+  .podium-card {
+    width: 33.33%;
+    padding: 15px 8px;
+  }
+
+  .podium-card h3 {
+    font-size: 15px;
+  }
+
+  .podium-card span {
+    font-size: 10px;
+  }
+
+  .podium-card.first {
+    height: 190px;
+  }
+
+  .podium-card.second {
+    height: 155px;
+  }
+
+  .podium-card.third {
+    height: 135px;
+  }
+}
+
+@media (max-width: 450px) {
+  .podium-container {
+    gap: 6px;
+  }
+
+  .podium-card {
+    padding: 12px 5px;
+  }
+
+  .podium-card h3 {
+    font-size: 13px;
+  }
+}
+
+
+/* ITEM DO RANKING */
+
+.top20-item {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 18px 22px;
+  background: #171717;
+  border: 1px solid #292929;
+  border-radius: 10px;
+  transition: .3s ease;
+}
+
+.top20-item:hover {
+  border-color: #e9b949;
+  transform: translateX(5px);
+}
+
+.top20-position {
+  color: #e9b949;
+  font-size: 22px;
+  font-weight: bold;
+  min-width: 35px;
+}
+
+.top20-anime-image {
+  width: 65px;
+  height: 85px;
+  background: #292929;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #888;
+  font-size: 12px;
+  flex-shrink: 0;
+}
+
+.top20-anime-info {
+  flex: 1;
+}
+
+.top20-anime-info h3 {
+  font-size: 17px;
+  margin-bottom: 8px;
+}
+
+.top20-anime-info p {
+  color: #999;
+  font-size: 13px;
+}
+
+.top20-anime-rating {
+  color: #e9b949;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 500px) {
+  .top20-item {
+    gap: 12px;
+    padding: 14px 10px;
+  }
+
+  .top20-position {
+    font-size: 18px;
+    min-width: 25px;
+  }
+
+  .top20-anime-image {
+    width: 50px;
+    height: 70px;
+  }
+
+  .top20-anime-info h3 {
+    font-size: 14px;
+  }
+
+  .top20-anime-info p {
+    font-size: 11px;
+  }
+
+  .top20-anime-rating {
+    font-size: 13px;
+  }
+}

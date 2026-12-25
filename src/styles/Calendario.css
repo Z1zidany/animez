@@ -1,0 +1,105 @@
+
+/* CABEÇALHO */
+
+.calendar-header {
+  text-align: center;
+  padding: 45px 0 35px;
+}
+
+.calendar-header span {
+  color: #e9b949;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.calendar-header h1 {
+  font-size: 36px;
+  margin: 18px 0 12px;
+}
+
+.calendar-header p {
+  color: #aaa;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+
+/* CONTEÚDO */
+
+.calendar-content {
+  margin-top: 25px;
+}
+
+.calendar-week h2 {
+  font-size: 22px;
+  margin-bottom: 25px;
+}
+
+
+/* DIAS DA SEMANA */
+
+.calendar-days {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 12px;
+}
+
+.calendar-day {
+  background: #171717;
+  border: 1px solid #292929;
+  border-radius: 9px;
+  padding: 20px 10px;
+  text-align: center;
+  cursor: pointer;
+  transition: .3s ease;
+}
+
+.calendar-day:hover {
+  border-color: #e9b949;
+  transform: translateY(-4px);
+}
+
+.calendar-day span {
+  color: #e9b949;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.calendar-day h3 {
+  color: #eee;
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+
+/* LANÇAMENTOS */
+
+.calendar-releases {
+  margin-top: 35px;
+  min-height: 200px;
+}
+
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 800px) {
+  .calendar-days {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+@media (max-width: 500px) {
+  .calendar-header h1 {
+    font-size: 28px;
+  }
+
+  .calendar-header p {
+    font-size: 13px;
+  }
+
+  .calendar-days {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+}
